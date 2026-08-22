@@ -12,7 +12,7 @@
  
 ## 🖥️ CyberTweak là gì?
  
-**CyberTweak** là ứng dụng tối ưu hóa hệ thống và tăng cường bảo mật/riêng tư dành cho Windows, được xây dựng dành cho những ai muốn máy tính chạy nhanh hơn, gọn hơn và an toàn hơn — mà không cần đánh đổi dữ liệu cá nhân của mình.
+**CyberTweak** là ứng dụng tối ưu hóa hệ thống và tăng cường bảo mật/riêng tư dành cho Windows, được xây dựng dành cho những ai muốn máy tính chạy nhanh hơn, gọn hơn và an toàn hơn - mà không cần đánh đổi dữ liệu cá nhân của mình.
  
 Không quảng cáo. Không thu thập dữ liệu. Không mua trong ứng dụng.  
 Chỉ là một công cụ làm đúng việc nó nên làm.
