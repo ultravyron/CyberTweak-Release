@@ -41,7 +41,7 @@ Chỉ là một công cụ làm đúng việc nó nên làm.
 - ❌ Không thu thập dữ liệu người dùng
 - ❌ Không quảng cáo
 - ❌ Không mua hàng trong ứng dụng
-- ✅ Toàn bộ xử lý diễn ra cục bộ trên máy của bạn
+- ❌ Không virus/malware/rat/trojan
 ---
  
 ## 🌐 Ngôn ngữ
@@ -54,7 +54,7 @@ Trang web và ứng dụng hỗ trợ song ngữ **🇻🇳 Tiếng Việt** / *
  
 Tham gia Discord để cập nhật tính năng mới, góp ý và trao đổi cùng cộng đồng CyberTweak:
  
-**[👉 Discord Server](https://discord.gg/8DC7SjKdqG)**
+**[👉 Discord Server](https://discord.gg/2gEEZuMAvH)**
  
 ---
  
@@ -62,7 +62,7 @@ Tham gia Discord để cập nhật tính năng mới, góp ý và trao đổi c
  
 | Phiên bản | Nền tảng | Ghi chú |
 |---|---|---|
-| **v1.5.0** | Windows 10/11 (64-bit) | Yêu cầu quyền Administrator |
+| Windows 10/11 (64-bit) | Yêu cầu quyền Administrator |
  
 > 🔗 Trang tải chính thức duy nhất: **[cybertweak.vercel.app](https://cybertweak.vercel.app/)**  
 > ⚠️ Vui lòng không tải CyberTweak từ bất kỳ nguồn nào khác ngoài trang web chính thức.
@@ -72,6 +72,6 @@ Tham gia Discord để cập nhật tính năng mới, góp ý và trao đổi c
 <div align="center">
 Made with care for a faster, cleaner, more private Windows.
  
-**CyberTweak © 2026**
+**Alexei © 2026**
  
 </div>
