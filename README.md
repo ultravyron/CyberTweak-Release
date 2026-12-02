@@ -4,7 +4,6 @@
 ### Tối ưu & Bảo mật Windows - Sang trọng, Riêng tư, Không rác
  
 [![Website](https://img.shields.io/badge/Website-cybertweak.vercel.app-4DD2F0?style=for-the-badge)](https://cybertweak.vercel.app/)
-[![Version](https://img.shields.io/badge/version-1.6.0-1465C2?style=for-the-badge)]()
 [![Privacy First](https://img.shields.io/badge/Privacy-First-success?style=for-the-badge)]()
  
 </div>
